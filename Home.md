@@ -1,5 +1,5 @@
-## Desain ERD:
-
+## Design ERD:
+![Design ERD](https://photos.google.com/search/_tra_/photo/AF1QipM-gS9apMwJibWOW2C94cGkYC_IPkAkuquPeFDn)
 ## Fitur Utama:
 1. Pengguna dapat melihat & membuat pertanyaan baru yang terdiri dari: judul, isi pertanyaan, dan tag (memerlukan autentikasi).
 
