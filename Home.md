@@ -2,7 +2,7 @@
 ![Design ERD](https://imagehost.com.au//w9BaH)
 
 ## Fitur Utama:
-1. Pengguna dapat melihat & membuat pertanyaan baru yang terdiri dari: judul, isi pertanyaan, dan tag (memerlukan autentikasi).
+☑ Pengguna dapat melihat & membuat pertanyaan baru yang terdiri dari: judul, isi pertanyaan, dan tag (memerlukan autentikasi).
 
 2. Setiap pertanyaan memiliki penanda waktu (created_at, updated_at).
 
