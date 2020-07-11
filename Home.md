@@ -1,5 +1,5 @@
 ## Design ERD:
-![Design ERD](https://imagehost.com.au//w9BaH)
+![Design ERD](https://imagehost.com.au//YrNkE)
 
 ## Fitur Utama:
 ☑ Pengguna dapat melihat & membuat pertanyaan baru yang terdiri dari: judul, isi pertanyaan, dan tag (memerlukan autentikasi).
