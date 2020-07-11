@@ -22,6 +22,6 @@
 
 ☑ Pembuat pertanyaan dapat menandai jawaban yang menurut dia paling tepat menyelesaikan masalahnya.
 
-☐ Setiap jawaban yang ditandai sebagai jawaban tepat maka pengguna yang membuat jawaban tersebut mendapatkan tambahan reputasi 15 poin.
+☑ Setiap jawaban yang ditandai sebagai jawaban tepat maka pengguna yang membuat jawaban tersebut mendapatkan tambahan reputasi 15 poin.
 
 ☑ Pengguna yang boleh downvote adalah pengguna dengan reputasi minimal 15 poin.
